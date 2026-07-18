@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+redis
+anthropic
+pywebpush
+python-dotenv
+arize-otel
+openinference-instrumentation-anthropic
+opentelemetry-sdk
+python-jose[cryptography]
