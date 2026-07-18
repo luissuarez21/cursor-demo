@@ -67,17 +67,17 @@
   --radius: 0.75rem;
 
   /* ── Cadence palette ─────────────────────────────────────────── */
-  --sand-50:  #FFFEF5;
-  --sand-100: #FEF9EE;
-  --sand-200: #F5E6C8;
+  --sand-50:  #FFFBFD;
+  --sand-100: #FDF2F8;
+  --sand-200: #FBCFE8;
 
-  --bloom-400: #FDE047;
-  --bloom-500: #CA8A04;
-  --bloom-600: #A16207;
+  --bloom-400: #F9A8D4;
+  --bloom-500: #DB2777;
+  --bloom-600: #BE185D;
 
-  --leaf-600: #92710C;
-  --leaf-700: #713F12;
-  --leaf-800: #422006;
+  --leaf-600: #9D174D;
+  --leaf-700: #831843;
+  --leaf-800: #500724;
 
   --ink:       #1C1917;
   --ink-muted: #78716C;

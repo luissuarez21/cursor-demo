@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 
 /**
- * App-open splash: the Cade app-icon "pops" in over a yellow wash, the
+ * App-open splash: the Cade app-icon "pops" in over a pink wash, the
  * wordmark rises, then the whole overlay fades to reveal the app beneath.
  *
  * Rendered once per full page load (mounts with RootComponent). Client-side

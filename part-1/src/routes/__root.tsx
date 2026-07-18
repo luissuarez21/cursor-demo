@@ -85,7 +85,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:description", content: "A warm daily check-in companion for your pregnancy journey." },
       { property: "og:type", content: "website" },
       // PWA / iOS "Add to Home Screen" — installable icon + full-screen standalone
-      { name: "theme-color", content: "#CA8A04" },
+      { name: "theme-color", content: "#DB2777" },
       { name: "mobile-web-app-capable", content: "yes" },
       { name: "apple-mobile-web-app-capable", content: "yes" },
       { name: "apple-mobile-web-app-status-bar-style", content: "default" },

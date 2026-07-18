@@ -145,12 +145,12 @@ function hashStr(s: string): number {
 }
 
 const FACE_CONFIGS = [
-  { bg: "#FEF9C3", skin: "#FDDBB4", hair: "#2D1B0E", hairStyle: 1 },
+  { bg: "#FBCFE8", skin: "#FDDBB4", hair: "#2D1B0E", hairStyle: 1 },
   { bg: "#E0F2FE", skin: "#F4C794", hair: "#7D4A1E", hairStyle: 2 },
   { bg: "#FCE7F3", skin: "#C68642", hair: "#1A1A1A", hairStyle: 0 },
-  { bg: "#FEF9EE", skin: "#8D5524", hair: "#0D0D0D", hairStyle: 3 },
+  { bg: "#FDF2F8", skin: "#8D5524", hair: "#0D0D0D", hairStyle: 3 },
   { bg: "#ECFDF5", skin: "#F1C27D", hair: "#8B1A1A", hairStyle: 1 },
-  { bg: "#FEF9C3", skin: "#3E1C00", hair: "#1A1A1A", hairStyle: 0 },
+  { bg: "#FBCFE8", skin: "#3E1C00", hair: "#1A1A1A", hairStyle: 0 },
   { bg: "#FFF7ED", skin: "#FDDBB4", hair: "#C9A84C", hairStyle: 2 },
   { bg: "#F0FDF4", skin: "#C68642", hair: "#3B2314", hairStyle: 3 },
 ] as const;
@@ -1199,14 +1199,14 @@ function AdherenceCard({ pct }: { pct: number | null }) {
   const SIZE = 70; const R = 27; const SW = 5.5;
   const circ = 2 * Math.PI * R;
   const fill = pct != null ? Math.max(0, Math.min(1, pct / 100)) * circ : 0;
-  const fillColor = pct == null ? "#F5E6C8"
+  const fillColor = pct == null ? "#FBCFE8"
     : pct >= 80 ? "#2D6A4F" : pct >= 60 ? "#92400E" : "#9B1C1C";
   return (
     <div className="bg-surface border border-sand-200 rounded-2xl p-4 flex flex-col">
       <p className="text-[11px] font-semibold uppercase tracking-widest text-bloom-600 mb-2">Adherence</p>
       <div className="flex items-center gap-3">
         <svg width={SIZE} height={SIZE} viewBox={`0 0 ${SIZE} ${SIZE}`} className="shrink-0">
-          <circle cx={SIZE/2} cy={SIZE/2} r={R} fill="none" stroke="#F5E6C8" strokeWidth={SW} />
+          <circle cx={SIZE/2} cy={SIZE/2} r={R} fill="none" stroke="#FBCFE8" strokeWidth={SW} />
           <circle cx={SIZE/2} cy={SIZE/2} r={R} fill="none" stroke={fillColor} strokeWidth={SW}
             strokeDasharray={`${fill} ${circ - fill}`} strokeLinecap="round"
             transform={`rotate(-90 ${SIZE/2} ${SIZE/2})`}
@@ -1255,17 +1255,17 @@ function BPChart({ data }: { data: { day: string; sys: number; dia: number }[] }
       <svg viewBox={`0 0 ${W} ${H}`} className="w-full h-auto" preserveAspectRatio="none">
         {[80, 100, 120, 140].map((v) => (
           <g key={v}>
-            <line x1={PAD.l} x2={W-PAD.r} y1={ys(v)} y2={ys(v)} stroke="#F5E6C8" strokeWidth="1" />
+            <line x1={PAD.l} x2={W-PAD.r} y1={ys(v)} y2={ys(v)} stroke="#FBCFE8" strokeWidth="1" />
             <text x={4} y={ys(v)+3} fontSize="9" fill="#78716C">{v}</text>
           </g>
         ))}
         <line x1={PAD.l} x2={W-PAD.r} y1={ys(140)} y2={ys(140)} stroke="#9B1C1C" strokeWidth="1" strokeDasharray="4 3" opacity="0.5" />
-        <path d={sysPath} stroke="#CA8A04" strokeWidth="2.5" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-        <path d={diaPath} stroke="#FDE047" strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+        <path d={sysPath} stroke="#DB2777" strokeWidth="2.5" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+        <path d={diaPath} stroke="#F9A8D4" strokeWidth="2" fill="none" strokeLinecap="round" strokeLinejoin="round" />
         {data.map((d, i) => (
           <g key={i}>
-            <circle cx={xs(i)} cy={ys(d.sys)} r={d.sys >= 140 ? 4.5 : 3} fill={d.sys >= 140 ? "#9B1C1C" : "#CA8A04"} />
-            <circle cx={xs(i)} cy={ys(d.dia)} r="2.5" fill="#FDE047" />
+            <circle cx={xs(i)} cy={ys(d.sys)} r={d.sys >= 140 ? 4.5 : 3} fill={d.sys >= 140 ? "#9B1C1C" : "#DB2777"} />
+            <circle cx={xs(i)} cy={ys(d.dia)} r="2.5" fill="#F9A8D4" />
             <text x={xs(i)} y={H-4} fontSize="9" fill="#78716C" textAnchor="middle">{d.day}</text>
           </g>
         ))}
